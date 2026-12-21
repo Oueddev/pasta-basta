@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Pasta &amp; Basta — Pizzeria, restaurant et bar à la Zone du Bois, Ouagadougou</title>
-<meta name="description" content="Pasta &amp; Basta, Zone du Bois à Ouagadougou : pizzas, pâtes fraîches, paninis et plats du jour, bar jusqu'au bout de la nuit. Programme de la semaine, carte et commande WhatsApp au +226 55 82 16 40.">
+<meta name="description" content="Pasta &amp; Basta, Zone du Bois à Ouagadougou : pizzas, pâtes fraîches, paninis et plats du jour, bar jusqu'au bout de la nuit. Programme de la semaine, carte et commande par SMS au +226 55 82 16 40.">
 <meta name="theme-color" content="#FBF2E2">
 <meta property="og:type" content="restaurant">
 <meta property="og:title" content="Pasta &amp; Basta — Pizzeria · Restaurant · Bar">
@@ -225,7 +225,7 @@ h1{font-size:clamp(2.6rem,11.5vw,4rem)}
       <a href="#pizzas">Les pizzas</a><a href="#carte">La carte</a><a href="#semaine">La semaine</a><a href="#maison">La maison</a><a href="#infos">Infos</a>
     </nav>
     <div class="nav-r">
-      <a class="btn btn-tom" href="https://wa.me/22655821640?text=Bonjour%20Pasta%20%26%20Basta%2C%20je%20souhaite%20commander." target="_blank" rel="noopener">Commander</a>
+      <a class="btn btn-tom" href="sms:+22655821640?body=Bonjour%20Pasta%20%26%20Basta%2C%20je%20souhaite%20commander.">Commander</a>
       <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
     </div>
   </div>
@@ -285,7 +285,7 @@ h1{font-size:clamp(2.6rem,11.5vw,4rem)}
   <div class="wrap">
     <div class="sec-head">
       <div><span class="eyebrow">02 — La carte</span><h2 data-split>Tout ce qu'on sait <em>de l'ardoise.</em></h2></div>
-      <p data-reveal>Ajoutez vos plats : le total se calcule et la commande part sur le WhatsApp du restaurant. Seuls les plats dont le prix est connu ont un bouton.</p>
+      <p data-reveal>Ajoutez vos plats : le total se calcule et la commande part par SMS au restaurant. Seuls les plats dont le prix est connu ont un bouton.</p>
     </div>
     <div class="toolbar">
       <div class="chips" id="chips" role="tablist" aria-label="Catégories de la carte"></div>
@@ -381,7 +381,7 @@ h1{font-size:clamp(2.6rem,11.5vw,4rem)}
         <dl>
           <dt>Adresse</dt><dd>Zone du Bois, route de l'Onatel<br>Ouagadougou, Burkina Faso</dd>
           <dt>Téléphone</dt><dd><a href="tel:+22655821640">+226 55 82 16 40</a><br><a href="tel:+22652753565">+226 52 75 35 65</a></dd>
-          <dt>WhatsApp</dt><dd><a href="https://wa.me/22655821640?text=Bonjour%20Pasta%20%26%20Basta." target="_blank" rel="noopener">Écrire au restaurant</a></dd>
+          <dt>SMS</dt><dd><a href="sms:+22655821640?body=Bonjour%20Pasta%20%26%20Basta.">Écrire au restaurant</a></dd>
           <dt>Réseaux</dt><dd><a href="https://www.facebook.com/PastaEBastaOuaga/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/bastaouaga/" target="_blank" rel="noopener">Instagram @bastaouaga</a></dd>
         </dl>
         <div class="hours" id="hours"></div>
@@ -404,7 +404,7 @@ h1{font-size:clamp(2.6rem,11.5vw,4rem)}
     <div class="fgrid">
       <div><h4>Pasta &amp; Basta</h4><p>Pizzeria, restaurant et bar. Zone du Bois, Ouagadougou. Ouvert tous les jours.</p></div>
       <div class="flinks">
-        <a href="https://wa.me/22655821640" target="_blank" rel="noopener">WhatsApp · +226 55 82 16 40</a>
+        <a href="tel:+22655821640">Téléphone · +226 55 82 16 40</a>
         <a href="tel:+22652753565">Téléphone · +226 52 75 35 65</a>
         <a href="https://www.facebook.com/PastaEBastaOuaga/" target="_blank" rel="noopener">Facebook</a>
         <a href="https://www.instagram.com/bastaouaga/" target="_blank" rel="noopener">Instagram</a>
@@ -418,7 +418,7 @@ h1{font-size:clamp(2.6rem,11.5vw,4rem)}
   <div><b id="cart-total">0 FCFA</b><small id="cart-count">0 plat</small></div>
   <div style="display:flex;gap:10px;align-items:center">
     <button id="cart-clear" style="background:none;border:1px solid rgba(255,255,255,.3);color:#F6ECD6;border-radius:999px;padding:10px 16px;font-size:.78rem;cursor:pointer">Vider</button>
-    <a id="cart-go" href="https://wa.me/22655821640?text=Bonjour%20Pasta%20%26%20Basta" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+    <a id="cart-go" href="sms:+22655821640?body=Bonjour%20Pasta%20%26%20Basta">Envoyer par SMS</a>
   </div>
 </div>
 
@@ -473,7 +473,7 @@ function render(){
 if(chips){CATS.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("role","tab");b.setAttribute("aria-selected",i===0?"true":"false");b.textContent=c[1];b.onclick=function(){active=c[0];shown=9;[].forEach.call(chips.children,function(x){x.setAttribute("aria-selected","false");});b.setAttribute("aria-selected","true");render();};chips.appendChild(b);});}
 if(q) q.addEventListener("input",render);
 render();
-/* ---------- panier WhatsApp ---------- */
+/* ---------- panier SMS ---------- */
 var cart={},bar=document.getElementById("cartbar"),tot=document.getElementById("cart-total"),cnt=document.getElementById("cart-count"),go=document.getElementById("cart-go");
 function upd(){
   var n=0,s=0,lines=[];
@@ -481,7 +481,7 @@ function upd(){
   if(!tot||!cnt||!bar) return;
   tot.textContent=fmt(s);cnt.textContent=n+(n>1?" plats":" plat");
   bar.classList.toggle("on",n>0);
-  if(go) go.href="https://wa.me/22655821640?text="+encodeURIComponent("Bonjour Pasta & Basta, je souhaite commander :\n"+lines.join("\n")+"\n\nTotal : "+fmt(s)+"\n\nÀ emporter ou en livraison — adresse et heure à préciser.");
+  if(go) go.href="sms:+22655821640?body="+encodeURIComponent("Bonjour Pasta & Basta, je souhaite commander :\n"+lines.join("\n")+"\n\nTotal : "+fmt(s)+"\n\nÀ emporter ou en livraison — adresse et heure à préciser.");
 }
 function onAdd(e){
   var b=e.target.closest?e.target.closest(".add,.pz .add"):null;if(!b)return;
