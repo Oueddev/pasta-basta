@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pasta &amp; Basta — Pizzeria, restaurant et bar à la Zone du Bois, Ouagadougou</title>
+<meta name="description" content="Pasta &amp; Basta, Zone du Bois à Ouagadougou : pizzas, pâtes fraîches, paninis et plats du jour, bar jusqu'au bout de la nuit. Programme de la semaine, carte et commande WhatsApp au +226 55 82 16 40.">
+<meta name="theme-color" content="#FBF2E2">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Pasta &amp; Basta — Pizzeria · Restaurant · Bar">
+<meta property="og:description" content="Zone du Bois, Ouagadougou. Pizzas, pâtes fraîches, bar et soirées à thème tous les soirs de la semaine.">
+<meta property="og:url" content="https://oueddev.github.io/pasta-basta/">
+<meta property="og:image" content="https://oueddev.github.io/pasta-basta/img/bar-nuit.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C63A2C'/%3E%3Ccircle cx='32' cy='32' r='30' fill='none' stroke='%2314563F' stroke-width='4'/%3E%3Ctext x='32' y='41' font-size='26' text-anchor='middle' fill='%23FFF7EC' font-family='Georgia'%3EP%26B%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/bar-nuit.jpg">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden}
+:root{
+--cream:#FBF2E2;--paper:#FFFBF3;--tomato:#C63A2C;--tomato-d:#9B2A1F;--basil:#14563F;--basil-l:#1F7A58;--olive:#7C8A3E;--gold:#E5A93B;--ink:#2B1A1C;--ink2:#6A5754;--line:rgba(43,26,28,.14);
+--serif:"Fraunces",Georgia,serif;--ital:"Instrument Serif",Georgia,serif;--sans:"Manrope",system-ui,sans-serif;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.trilo{height:6px;background:linear-gradient(90deg,var(--basil) 0 33.33%,var(--paper) 33.33% 66.66%,var(--tomato) 66.66% 100%);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:60;background:rgba(251,242,226,.86);backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid var(--line);transition:box-shadow .4s}
+header.on{box-shadow:0 10px 30px -18px rgba(43,26,28,.45)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.seal{width:48px;height:48px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff 0 12%,var(--tomato) 13% 30%,var(--basil) 31% 62%,var(--gold) 63% 100%);position:relative;box-shadow:inset 0 0 0 3px var(--paper),0 6px 18px -8px rgba(43,26,28,.5);flex:none}
+.seal:after{content:"P&B";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-family:var(--ital);font-size:16px;letter-spacing:.02em;text-shadow:0 1px 4px rgba(0,0,0,.4)}
+.brand b{display:block;font-family:var(--serif);font-weight:800;font-size:1.12rem;letter-spacing:.02em;line-height:1}
+.brand small{display:block;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink2);margin-top:5px}
+nav.links{display:flex;gap:26px;font-size:.85rem;letter-spacing:.02em}
+nav.links a{text-decoration:none;position:relative;padding:6px 0;color:var(--ink)}
+nav.links a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--tomato);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+nav.links a:hover:after{transform:scaleX(1)}
+.nav-r{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:999px;text-decoration:none;font-size:.86rem;letter-spacing:.04em;border:1px solid transparent;transition:transform .3s,background .3s,box-shadow .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn-tom{background:var(--tomato);color:#FFF7EC;box-shadow:0 14px 28px -14px rgba(198,58,44,.75)}
+.btn-tom:hover{background:var(--tomato-d)}
+.btn-ghost{border-color:var(--line);background:rgba(255,255,255,.4)}
+.btn-basil{background:var(--basil);color:#FFF7EC}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--paper);align-items:center;justify-content:center;flex-direction:column;gap:5px;cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);transition:transform .3s}
+.mpanel{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 5vw 20px;box-shadow:0 24px 40px -24px rgba(43,26,28,.4)}
+.mpanel a{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;font-family:var(--serif);font-size:1.4rem}
+.mpanel.on{display:block}
+/* HERO */
+.hero{position:relative;padding:56px 0 64px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:820px;height:820px;right:-300px;top:-320px;border-radius:50%;background:radial-gradient(circle,rgba(229,169,59,.28),rgba(229,169,59,0) 62%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--tomato);margin-bottom:22px}
+.kicker:before{content:"";width:38px;height:1px;background:var(--tomato)}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.9rem,6.3vw,5.5rem);line-height:.94;letter-spacing:-.02em;margin:0 0 22px;font-variation-settings:"SOFT" 60,"WONK" 1}
+h1 em{font-family:var(--ital);font-weight:400;font-style:italic;color:var(--tomato);letter-spacing:0}
+h1 .bas{color:var(--basil)}
+.lede{max-width:30em;color:var(--ink2);font-size:1.06rem;margin:0 0 30px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:.8rem;color:var(--ink2)}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--basil-l);display:inline-block}
+/* collage */
+.collage{position:relative;height:560px}
+.collage img{position:absolute;object-fit:cover;border-radius:24px;box-shadow:0 30px 60px -30px rgba(43,26,28,.65);will-change:transform}
+.c1{width:58%;height:74%;left:0;top:2%;border-radius:200px 200px 24px 24px!important}
+.c2{width:46%;height:44%;right:0;top:0}
+.c3{width:44%;height:36%;right:6%;bottom:0;border-radius:24px 24px 24px 24px}
+.stamp{position:absolute;left:46%;top:44%;width:120px;height:120px;border-radius:50%;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;text-align:center;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--tomato);box-shadow:0 16px 30px -18px rgba(43,26,28,.5);animation:spin 26s linear infinite}
+.stamp b{display:block;font-family:var(--ital);font-size:1.1rem;letter-spacing:.02em;color:var(--ink)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stamp:before{content:"";position:absolute;inset:8px;border-radius:50%;border:1px dashed rgba(198,58,44,.5)}
+/* BAND */
+.band{background:var(--basil);color:#F7EEDC;overflow:hidden;padding:14px 0;transform:rotate(-.6deg);margin:6px 0 0}
+.band .track{display:flex;gap:34px;white-space:nowrap;width:max-content;animation:slide 34s linear infinite}
+.band span{font-family:var(--serif);font-size:1.05rem;letter-spacing:.06em;display:inline-flex;align-items:center;gap:34px}
+.band span:after{content:"✦";color:var(--gold);font-size:.8rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* sections */
+section{padding:86px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:42px}
+.eyebrow{font-size:.68rem;letter-spacing:.28em;text-transform:uppercase;color:var(--tomato);margin-bottom:14px;display:block}
+h2{font-family:var(--serif);font-weight:800;font-size:clamp(2rem,4.4vw,3.5rem);line-height:1;letter-spacing:-.015em;margin:0}
+h2 em{font-family:var(--ital);font-style:italic;font-weight:400;color:var(--tomato)}
+.sec-head p{max-width:26em;color:var(--ink2);margin:0;font-size:.98rem}
+/* pizzas */
+.pizza-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pz{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px 24px 22px;overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s}
+.pz:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 30px 50px -30px rgba(43,26,28,.5)}
+.pz:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-60px;top:-60px;background:radial-gradient(circle,rgba(198,58,44,.16),transparent 70%)}
+.pz h3{font-family:var(--serif);font-size:1.55rem;margin:0 0 6px;letter-spacing:-.01em}
+.pz p{margin:0;color:var(--ink2);font-size:.9rem;min-height:2.6em}
+.pz .pr{display:flex;align-items:baseline;justify-content:space-between;margin-top:18px;padding-top:14px;border-top:1px dashed var(--line)}
+.pz .pr b{font-family:var(--serif);font-size:1.3rem;color:var(--tomato)}
+.pz .pr small{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.pz .add{border:none;background:var(--basil);color:#fff;width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.1rem;line-height:1;transition:transform .25s,background .25s}
+.pz .add:hover{transform:scale(1.1);background:var(--basil-l)}
+/* carte */
+#carte{background:linear-gradient(180deg,var(--cream),#F7EAD4 40%,var(--cream))}
+.toolbar{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;margin-bottom:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--paper);padding:9px 18px;border-radius:999px;font-size:.8rem;cursor:pointer;transition:background .3s,color .3s,border-color .3s;color:var(--ink)}
+.chip[aria-selected="true"]{background:var(--tomato);color:#FFF7EC;border-color:var(--tomato)}
+.search{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:9px 16px;min-width:230px}
+.search input{border:none;background:transparent;font:inherit;font-size:.86rem;outline:none;width:100%;color:var(--ink)}
+.carte-list{display:grid;grid-template-columns:1fr 1fr;gap:10px 34px}
+.dish{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 4px;border-bottom:1px solid var(--line)}
+.dish h4{font-family:var(--serif);font-size:1.14rem;margin:0 0 2px;font-weight:700}
+.dish p{margin:0;font-size:.82rem;color:var(--ink2)}
+.dish-actions{display:flex;align-items:center;gap:12px;flex:none}
+.pr{text-align:right;font-family:var(--serif);color:var(--tomato);font-weight:700;font-size:1.02rem;white-space:nowrap}
+.pr small{display:block;font-family:var(--sans);font-weight:400;font-size:.66rem;color:var(--ink2);letter-spacing:.04em}
+.add{border:1px solid var(--line);background:transparent;width:32px;height:32px;border-radius:50%;cursor:pointer;color:var(--basil);font-size:1.05rem;line-height:1;transition:background .25s,color .25s}
+.add:hover{background:var(--basil);color:#fff}
+.more{display:block;width:100%;margin:24px 0 4px;padding:16px 18px;border:1px dashed rgba(198,58,44,.5);background:rgba(229,169,59,.1);color:var(--tomato);font-size:.84rem;letter-spacing:.06em;text-transform:uppercase;border-radius:14px;cursor:pointer;transition:background .3s}
+.more:hover{background:rgba(229,169,59,.22)}
+.empty{color:var(--ink2);font-style:italic}
+.note{font-size:.78rem;color:var(--ink2);margin-top:26px;max-width:60em}
+/* rendez-vous */
+.rdv{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rdv article{background:var(--basil);color:#F4EBD8;border-radius:24px;padding:28px 24px;position:relative;overflow:hidden;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .5s}
+.rdv article:nth-child(2){background:var(--tomato)}
+.rdv article:nth-child(3){background:#8C5A2B}
+.rdv article:nth-child(4){background:#3C5A3A}
+.rdv article:hover{transform:translateY(-6px) rotate(.4deg)}
+.rdv time{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.rdv h3{font-family:var(--serif);font-size:1.6rem;line-height:1.05;margin:14px 0 8px}
+.rdv p{margin:0;font-size:.86rem;opacity:.88}
+.rdv i{font-style:normal;font-size:2.2rem;line-height:1}
+/* galerie */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal figure{margin:0;position:relative;border-radius:18px;overflow:hidden;cursor:zoom-in;background:#ddd;aspect-ratio:1/1}
+.gal figure.tall{grid-row:span 2;aspect-ratio:auto}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.gal figure:hover img{transform:scale(1.07)}
+.gal figcaption{position:absolute;left:12px;bottom:10px;color:#fff;font-size:.72rem;letter-spacing:.04em;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+/* avis */
+.avis{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:stretch}
+.big-score{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:40px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.big-score b{font-family:var(--serif);font-size:5.4rem;line-height:.9;color:var(--tomato);font-weight:900}
+.big-score span{font-size:.8rem;letter-spacing:.08em;color:var(--ink2)}
+.big-score p{margin:14px 0 0;color:var(--ink2);font-size:.82rem}
+.scores{display:grid;grid-template-columns:1fr;gap:12px}
+.sc{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.sc b{font-family:var(--serif);font-size:2rem;color:var(--basil)}
+.sc small{display:block;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+/* infos */
+.infos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:34px}
+.panel h3{font-family:var(--serif);font-size:1.7rem;margin:0 0 18px}
+.panel dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:10px 14px;font-size:.92rem}
+.panel dt{color:var(--ink2);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}
+.panel dd{margin:0}
+.hours{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:22px 0 6px}
+.hours div{background:rgba(20,86,63,.07);border-radius:10px;padding:8px 4px;text-align:center;font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.hours div b{display:block;font-family:var(--serif);font-size:.95rem;color:var(--ink);letter-spacing:0}
+.hours div.open{background:var(--basil);color:#EEDFBF}
+.hours div.open b{color:#fff}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);margin:16px 0}
+.map iframe{display:block;width:100%;height:280px;border:0}
+/* panier */
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--basil);color:#F6ECD6;padding:12px 5vw calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:center;gap:16px;transform:translateY(110%);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.cartbar.on{transform:none}
+.cartbar b{font-family:var(--serif);font-size:1.2rem}
+.cartbar small{display:block;font-size:.7rem;letter-spacing:.08em;opacity:.75}
+.cartbar a{background:var(--gold);color:var(--ink);padding:12px 20px;border-radius:999px;text-decoration:none;font-size:.82rem;white-space:nowrap}
+/* footer */
+footer{background:var(--ink);color:#EBDCCB;padding:60px 0 30px;margin-top:40px}
+footer a{color:inherit}
+.fgrid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px;margin-bottom:34px}
+.fgrid h4{font-family:var(--serif);font-size:1.5rem;margin:0 0 10px;color:#fff}
+.fgrid p{margin:0;font-size:.82rem;opacity:.75;max-width:26em}
+.flinks{display:flex;flex-direction:column;gap:8px;font-size:.85rem}
+.fbot{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:.72rem;opacity:.6;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+/* reveal */
+[data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+[data-reveal].in{opacity:1;transform:none}
+[data-split] .w{display:inline-block;overflow:hidden;vertical-align:top}
+[data-split] .w i{display:inline-block;font-style:inherit;transform:translateY(105%);transition:transform .9s cubic-bezier(.16,1,.3,1)}
+[data-split].in .w i{transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-reveal]{opacity:1!important;transform:none!important}[data-split] .w i{transform:none!important}}
+@media print{[data-reveal]{opacity:1!important;transform:none!important}}
+/* mobile */
+@media (max-width:900px){
+nav.links{display:none}
+.burger{display:flex}
+.hero{padding:34px 0 44px}
+.hero-grid{grid-template-columns:1fr;gap:30px}
+.collage{height:380px}
+h1{font-size:clamp(2.6rem,11.5vw,4rem)}
+.sec-head{flex-direction:column;align-items:flex-start;gap:14px}
+.pizza-grid{grid-template-columns:1fr 1fr}
+.carte-list{grid-template-columns:1fr}
+.rdv{grid-template-columns:1fr 1fr}
+.gal{grid-template-columns:1fr 1fr}
+.avis,.infos{grid-template-columns:1fr}
+.big-score b{font-size:4rem}
+.panel{padding:26px 22px}
+.panel dl{grid-template-columns:1fr;gap:2px}
+.panel dt{margin-top:12px}
+}
+@media (max-width:560px){
+.pizza-grid{grid-template-columns:1fr}
+.rdv{grid-template-columns:1fr}
+.hours{grid-template-columns:repeat(4,1fr)}
+.search{min-width:100%}
+.collage{height:330px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#carte">Aller à la carte</a>
+<div class="trilo"></div>
+<header id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="seal" aria-hidden="true"></span><span><b>Pasta &amp; Basta</b><small>Pizzeria · Restaurant · Bar</small></span></a>
+    <nav class="links" aria-label="Navigation principale">
+      <a href="#pizzas">Les pizzas</a><a href="#carte">La carte</a><a href="#semaine">La semaine</a><a href="#maison">La maison</a><a href="#infos">Infos</a>
+    </nav>
+    <div class="nav-r">
+      <a class="btn btn-tom" href="https://wa.me/22655821640?text=Bonjour%20Pasta%20%26%20Basta%2C%20je%20souhaite%20commander." target="_blank" rel="noopener">Commander</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mpanel" id="mpanel"><a href="#pizzas">Les pizzas</a><a href="#carte">La carte</a><a href="#semaine">La semaine</a><a href="#maison">La maison</a><a href="#infos">Infos</a></div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">Zone du Bois · Ouagadougou</span>
+      <h1>Pizzas, pâtes <em>fraîches</em> et un bar qui ne dort <span class="bas">jamais.</span></h1>
+      <p class="lede">Pizzeria, restaurant et bar sous le même toit, dans une cour d'arbres et de grillages éclairée jusqu'au matin. Le programme change chaque soir ; la cuisine, elle, reste à l'ardoise.</p>
+      <div class="hero-cta">
+        <a class="btn btn-tom" href="#carte">Voir la carte et commander</a>
+        <a class="btn btn-ghost" href="tel:+22655821640">Appeler le 55 82 16 40</a>
+      </div>
+      <div class="facts">
+        <span><i class="dot"></i>Sur place · à emporter · livraison</span>
+        <span><i class="dot"></i>Ouvert 11h30 – minuit</span>
+        <span><i class="dot"></i>Google 4,2/5 · 156 avis</span>
+      </div>
+    </div>
+    <div class="collage" aria-hidden="false">
+      <img class="c1" src="img/bar-nuit.jpg" width="1200" height="1200" alt="Le bar de Pasta & Basta la nuit, éclairé de lumières chaudes, avec ses ventilateurs et ses fauteuils en rotin" fetchpriority="high" decoding="async">
+      <img class="c2" src="img/gnocchi.jpg" width="900" height="1200" alt="Plat de gnocchi à la sauce tomate servi chez Pasta & Basta" loading="lazy" decoding="async">
+      <img class="c3" src="img/cocktail-bleu.jpg" width="900" height="1200" alt="Cocktail bleu servi chez Pasta & Basta" loading="lazy" decoding="async">
+      <div class="stamp" aria-hidden="true"><div>PIZZERIA<b>dal 2017</b>BAR</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="band" aria-hidden="true"><div class="track">
+  <span>Pizza au four</span><span>Pâtes fraîches</span><span>Cocktails</span><span>Karaoké le samedi</span><span>BBQ le dimanche</span><span>Limoncello maison</span>
+  <span>Pizza au four</span><span>Pâtes fraîches</span><span>Cocktails</span><span>Karaoké le samedi</span><span>BBQ le dimanche</span><span>Limoncello maison</span>
+</div></div>
+
+<section id="pizzas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">01 — Les pizzas</span><h2 data-split>Six pizzas, <em>pas une de plus.</em></h2></div>
+      <p data-reveal>Ici, pas de carte de cinquante pages : la maison garde l'essentiel et le change au gré de l'ardoise. Voici les six pizzas relevées sur le menu publié.</p>
+    </div>
+    <div class="pizza-grid" id="pizza-grid">
+      <article class="pz" data-reveal><h3>Marinara</h3><p>Sauce tomate, origan.</p><div class="pr"><b>4 000 FCFA</b><button class="add" data-n="Marinara" aria-label="Ajouter Marinara au panier">+</button></div></article>
+      <article class="pz" data-reveal><h3>Margherita</h3><p>Sauce tomate, origan.</p><div class="pr"><b>4 000 FCFA</b><button class="add" data-n="Margherita" aria-label="Ajouter Margherita au panier">+</button></div></article>
+      <article class="pz" data-reveal><h3>Moit-Moit</h3><p>Sauce tomate, mozzarella, basilic.</p><div class="pr"><b>4 500 FCFA</b><button class="add" data-n="Moit-Moit" aria-label="Ajouter Moit-Moit au panier">+</button></div></article>
+      <article class="pz" data-reveal><h3>Napolitaine</h3><p>Sauce tomate, mozzarella, anchois.</p><div class="pr"><b>4 500 FCFA</b><button class="add" data-n="Napolitaine" aria-label="Ajouter Napolitaine au panier">+</button></div></article>
+      <article class="pz" data-reveal><h3>4 Saisons</h3><p>Assortiment de légumes, mozzarella.</p><div class="pr"><b>4 500 FCFA</b><button class="add" data-n="4 Saisons" aria-label="Ajouter 4 Saisons au panier">+</button></div></article>
+      <article class="pz" data-reveal><h3>Pesto</h3><p>Sauce tomate, mozzarella, pesto.</p><div class="pr"><b>5 000 FCFA</b><button class="add" data-n="Pesto" aria-label="Ajouter Pesto au panier">+</button></div></article>
+    </div>
+    <p class="note" data-reveal>Prix relevés sur le menu publié par l'établissement sur Tripadvisor le 21 décembre 2026 ; ils restent à confirmer avec la maison. Les prix affichés là-bas portent le symbole € par erreur : il s'agit de francs CFA.</p>
+  </div>
+</section>
+
+<section id="carte">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">02 — La carte</span><h2 data-split>Tout ce qu'on sait <em>de l'ardoise.</em></h2></div>
+      <p data-reveal>Ajoutez vos plats : le total se calcule et la commande part sur le WhatsApp du restaurant. Seuls les plats dont le prix est connu ont un bouton.</p>
+    </div>
+    <div class="toolbar">
+      <div class="chips" id="chips" role="tablist" aria-label="Catégories de la carte"></div>
+      <label class="search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Chercher un plat…" aria-label="Chercher un plat" spellcheck="true" lang="fr"></label>
+    </div>
+    <div class="carte-list" id="list"></div>
+    <p class="note">Sources : carte Tripadvisor et fiche Petit Futé (panini dès 1 500 FCFA, pâtes au pesto 3 000 FCFA, Castel 1 000 FCFA). Tout ce qui n'est pas chiffré est marqué « prix à confirmer » : la maison seule donne ses tarifs.</p>
+  </div>
+</section>
+
+<section id="semaine">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">03 — La semaine</span><h2 data-split>Un rendez-vous <em>chaque soir.</em></h2></div>
+      <p data-reveal>Le programme affiché par la maison. Chaque jour a son motif : pâtes, pizza, lasagne, shots, fête, karaoké, barbecue.</p>
+    </div>
+    <div class="rdv">
+      <article data-reveal><div><time>Lundi</time><h3>Pasta Club</h3><p>Une pâte du jour, généreuse, imaginée selon l'inspiration du patron.</p></div><i>🍝</i></article>
+      <article data-reveal><div><time>Mardi</time><h3>Promo Pizza</h3><p>Le jour des pizzas à prix offert par la maison.</p></div><i>🍕</i></article>
+      <article data-reveal><div><time>Mercredi</time><h3>Lasagne fraîche</h3><p>Sortie du four, la lasagne de la maison.</p></div><i>🧀</i></article>
+      <article data-reveal><div><time>Jeudi</time><h3>Mètre de shots</h3><p>Le comptoir s'allonge pour les amis.</p></div><i>🥃</i></article>
+      <article data-reveal><div><time>Vendredi</time><h3>Party</h3><p>DJ, cocktails et atmosphère de fête jusqu'à la fermeture.</p></div><i>🎶</i></article>
+      <article data-reveal><div><time>Samedi</time><h3>Karaoké</h3><p>Le micro est à vous, devant tout le monde.</p></div><i>🎤</i></article>
+      <article data-reveal><div><time>Dimanche</time><h3>BBQ &amp; reggae</h3><p>Dès midi : ambiance jamaïcaine, jerk chicken au barbecue.</p></div><i>🔥</i></article>
+      <article data-reveal style="grid-column:span 1"><div><time>Et aussi</time><h3>Billard, cartes, baby-foot</h3><p>Des soirées à thème le week-end, un bar bien garni et son limoncello maison.</p></div><i>🎱</i></article>
+    </div>
+    <div class="sec-head" style="margin-top:56px;margin-bottom:22px">
+      <div><span class="eyebrow">L'affiche de la maison</span><h2 data-split style="font-size:clamp(1.6rem,3vw,2.4rem)">Le programme, <em>tel quel.</em></h2></div>
+      <p data-reveal>Le programme de la semaine tel qu'affiché par Pasta &amp; Basta. On l'a reproduit plus haut dans nos couleurs, et le voici dans sa version d'origine.</p>
+    </div>
+    <figure data-reveal style="margin:0;border-radius:24px;overflow:hidden;border:1px solid var(--line);max-width:560px">
+      <img src="img/programme.jpg" width="1200" height="1200" alt="Affiche du programme de la semaine de Pasta & Basta : Pasta Club le lundi, Promo Pizza le mardi, Lasagne fraîche le mercredi, Mètre de shoots le jeudi, Party le vendredi, Karaoké le samedi, BBQ le dimanche." loading="lazy" decoding="async" style="width:100%;height:auto">
+    </figure>
+  </div>
+</section>
+
+<section id="maison">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">04 — La maison</span><h2 data-split>La cour, le bar, <em>les assiettes.</em></h2></div>
+      <p data-reveal>Des photos prises chez Pasta &amp; Basta : le bar la nuit, la salle en plein air, les cocktails et la cuisine.</p>
+    </div>
+    <div class="gal" id="gal">
+      <figure class="tall" data-cap="Le bar, la nuit"><img src="img/bar-nuit.jpg" alt="Vue de la salle et du bar de Pasta & Basta le soir" loading="lazy" decoding="async" width="1200" height="1200"></figure>
+      <figure data-cap="Cocktail du barman"><img src="img/cocktail-barman.jpg" alt="Le barman prépare un cocktail derrière le comptoir" loading="lazy" decoding="async" width="800" height="800"></figure>
+      <figure data-cap="Le comptoir"><img src="img/bar-comptoir.jpg" alt="Le comptoir du bar de Pasta & Basta illuminé, avec un baby-foot au premier plan" loading="lazy" decoding="async" width="1200" height="1200"></figure>
+      <figure data-cap="Épaule d'agneau confite"><img src="img/plat-agneau.jpg" alt="Épaule d'agneau confite servie avec des pommes sautées" loading="lazy" decoding="async" width="900" height="1200"></figure>
+      <figure data-cap="Gnocchi à la tomate"><img src="img/gnocchi.jpg" alt="Assiette de gnocchi à la sauce tomate" loading="lazy" decoding="async" width="900" height="1200"></figure>
+      <figure data-cap="Panini maison"><img src="img/panini.jpg" alt="Panini grillé servi avec tomates fraîches et salade" loading="lazy" decoding="async" width="900" height="1200"></figure>
+      <figure data-cap="La petite case et sa piscine"><img src="img/piscine.jpg" alt="Petite case au toit de chaume devant la piscine privée" loading="lazy" decoding="async" width="900" height="1200"></figure>
+      <figure data-cap="Limoncello made in Burkina"><img src="img/limoncello.jpg" alt="Bouteilles de limoncello maison étiquetées Pasta & Basta" loading="lazy" decoding="async" width="1200" height="1200"></figure>
+      <figure data-cap="La bière fraîche, au comptoir"><img src="img/bar-beaufort.jpg" alt="Bouteille de bière fraîche sur le comptoir du bar" loading="lazy" decoding="async" width="900" height="1200"></figure>
+    </div>
+    <p class="note" data-reveal>Photos : compte Instagram officiel @bastaouaga et photos de voyageurs publiées sur Tripadvisor. La petite case climatisée avec piscine privée se réserve selon les avis : à confirmer avec la maison.</p>
+  </div>
+</section>
+
+<section id="avis">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">05 — Les avis</span><h2 data-split>Ce que <em>les clients</em> en disent.</h2></div>
+      <p data-reveal>Notes relevées le 21 décembre 2026. Elles changent chaque semaine : la maison reste seule juge de ses chiffres.</p>
+    </div>
+    <div class="avis">
+      <div class="big-score" data-reveal>
+        <b>4,8</b><span>Tripadvisor · 47 avis</span>
+        <p>« nº 3 sur 158 restaurants à Ouagadougou » — classement Tripadvisor.</p>
+      </div>
+      <div class="scores">
+        <div class="sc" data-reveal><div><small>Google Maps</small><b>4,2/5</b></div><div style="text-align:right"><small>156 avis</small></div></div>
+        <div class="sc" data-reveal><div><small>Petit Futé</small><b>Recommandé</b></div><div style="text-align:right"><small>2024</small></div></div>
+        <div class="sc" data-reveal><div><small>Ambiance</small><b>4,5/5</b></div><div style="text-align:right"><small>note des internautes</small></div></div>
+      </div>
+    </div>
+    <div class="rdv" style="margin-top:22px">
+      <article data-reveal style="background:var(--paper);color:var(--ink);border:1px solid var(--line)"><div><time>Voyageur, 2025</time><p style="font-family:var(--serif);font-size:1.05rem;color:var(--ink);opacity:1">« Super ambiance la meilleur pizza de la ville et de loin !!!!! »</p></div></article>
+      <article data-reveal style="background:var(--paper);color:var(--ink);border:1px solid var(--line)"><div><time>Petit Futé</time><p style="font-family:var(--serif);font-size:1.05rem;color:var(--ink);opacity:1">« On y mange sur des tables bricolées en palettes de bois, drapées de nappes en pagne. »</p></div></article>
+      <article data-reveal style="background:var(--paper);color:var(--ink);border:1px solid var(--line)"><div><time>Voyageur, 2022</time><p style="font-family:var(--serif);font-size:1.05rem;color:var(--ink);opacity:1">« Un très bon lieu pour se distraire discret, différent et très convivial. »</p></div></article>
+      <article data-reveal style="background:var(--paper);color:var(--ink);border:1px solid var(--line)"><div><time>Voyageur, 2023</time><p style="font-family:var(--serif);font-size:1.05rem;color:var(--ink);opacity:1">« Repas, boisson, billard, karaoké, bbq : le top du top. »</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="infos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">06 — Infos pratiques</span><h2 data-split>Nous trouver, <em>nous joindre.</em></h2></div>
+      <p data-reveal>Zone du Bois, sur la route de l'Onatel. Le repère que tout le monde connaît : le grand portail et l'enseigne du bar.</p>
+    </div>
+    <div class="infos">
+      <div class="panel" data-reveal>
+        <h3>La maison</h3>
+        <dl>
+          <dt>Adresse</dt><dd>Zone du Bois, route de l'Onatel<br>Ouagadougou, Burkina Faso</dd>
+          <dt>Téléphone</dt><dd><a href="tel:+22655821640">+226 55 82 16 40</a><br><a href="tel:+22652753565">+226 52 75 35 65</a></dd>
+          <dt>WhatsApp</dt><dd><a href="https://wa.me/22655821640?text=Bonjour%20Pasta%20%26%20Basta." target="_blank" rel="noopener">Écrire au restaurant</a></dd>
+          <dt>Réseaux</dt><dd><a href="https://www.facebook.com/PastaEBastaOuaga/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/bastaouaga/" target="_blank" rel="noopener">Instagram @bastaouaga</a></dd>
+        </dl>
+        <div class="hours" id="hours"></div>
+        <p class="note">Horaires annoncés : 11h30 – minuit. Les sources ne concordent pas (certaines parlent de 3h ou même 5h du matin le week-end) : à confirmer avec la maison.</p>
+      </div>
+      <div class="panel" data-reveal>
+        <h3>Venir</h3>
+        <p class="note" style="margin-top:.4em">Pensez à réserver pour le dimanche midi (BBQ) et les soirs de karaoké.</p>
+        <div class="map"><iframe title="Carte de Pasta & Basta, Zone du Bois, Ouagadougou" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=-1.4943%2C12.3837%2C-1.4793%2C12.3883&amp;layer=mapnik&amp;marker=12.3860334%2C-1.4868218"></iframe></div>
+        <a class="btn btn-basil" href="https://www.google.com/maps/dir/?api=1&destination=12.3860334,-1.4868218" target="_blank" rel="noopener">Ouvrir l'itinéraire</a>
+        <a class="btn btn-ghost" style="margin-left:8px" href="https://maps.google.com/?cid=2719675494669670080" target="_blank" rel="noopener">Voir la fiche Google</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div><h4>Pasta &amp; Basta</h4><p>Pizzeria, restaurant et bar. Zone du Bois, Ouagadougou. Ouvert tous les jours.</p></div>
+      <div class="flinks">
+        <a href="https://wa.me/22655821640" target="_blank" rel="noopener">WhatsApp · +226 55 82 16 40</a>
+        <a href="tel:+22652753565">Téléphone · +226 52 75 35 65</a>
+        <a href="https://www.facebook.com/PastaEBastaOuaga/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/bastaouaga/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="fbot"><span>Site préparé par Massoud Ouédraogo, développeur à Ouagadougou — proposition non officielle.</span><span>Prix, horaires et programme à confirmer avec la maison.</span></div>
+  </div>
+</footer>
+
+<div class="cartbar" id="cartbar">
+  <div><b id="cart-total">0 FCFA</b><small id="cart-count">0 plat</small></div>
+  <div style="display:flex;gap:10px;align-items:center">
+    <button id="cart-clear" style="background:none;border:1px solid rgba(255,255,255,.3);color:#F6ECD6;border-radius:999px;padding:10px 16px;font-size:.78rem;cursor:pointer">Vider</button>
+    <a id="cart-go" href="https://wa.me/22655821640?text=Bonjour%20Pasta%20%26%20Basta" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+  </div>
+</div>
+
+<div id="lb" style="position:fixed;inset:0;z-index:90;background:rgba(43,26,28,.93);display:none;align-items:center;justify-content:center;padding:5vw" aria-hidden="true">
+  <img id="lb-img" alt="" style="max-width:92vw;max-height:82vh;border-radius:18px;object-fit:contain">
+  <p id="lb-cap" style="position:absolute;bottom:3vh;left:0;right:0;text-align:center;color:#F6ECD6;font-size:.85rem"></p>
+  <button id="lb-x" aria-label="Fermer" style="position:absolute;top:3vh;right:5vw;background:none;border:1px solid rgba(255,255,255,.4);color:#fff;width:44px;height:44px;border-radius:50%;font-size:1.2rem;cursor:pointer">×</button>
+</div>
+<script>
+(function(){var lb=document.getElementById('lb');var g=document.getElementById('gal');g.addEventListener('click',function(e){var f=e.target.closest('figure');if(!f)return;var s=f.querySelector('img');document.getElementById('lb-img').src=s.src;document.getElementById('lb-cap').textContent=f.getAttribute('data-cap')||'';lb.style.display='flex';});lb.addEventListener('click',function(e){if(e.target===lb||e.target.id==='lb-x'){lb.style.display='none';}});document.addEventListener('keydown',function(e){if(e.key==='Escape'){lb.style.display='none';}});})();
+</script>
+<script>
+(function(){
+"use strict";
+/* ---------- MENU (relevé sur les cartes publiées, à confirmer) ---------- */
+var MENU=[
+ {c:"pizzas",n:"Marinara",d:"Sauce tomate, origan",p:4000},
+ {c:"pizzas",n:"Margherita",d:"Sauce tomate, origan",p:4000},
+ {c:"pizzas",n:"Moit-Moit",d:"Sauce tomate, mozzarella, basilic",p:4500},
+ {c:"pizzas",n:"Napolitaine",d:"Sauce tomate, mozzarella, anchois",p:4500},
+ {c:"pizzas",n:"4 Saisons",d:"Assortiment de légumes, mozzarella",p:4500},
+ {c:"pizzas",n:"Pesto",d:"Sauce tomate, mozzarella, pesto",p:5000},
+ {c:"pates",n:"Pâtes fraîches maison",d:"La spécialité de la maison, servie al dente",p:null},
+ {c:"pates",n:"Pâtes au pesto",d:"Pesto maison",p:3000},
+ {c:"pates",n:"Plat du jour",d:"Annoncé à l’ardoise, selon le marché",p:null},
+ {c:"panini",n:"Panini",d:"Grillé à la demande",p:1500},
+ {c:"panini",n:"Tacos",d:"Le tacos de la maison",p:null},
+ {c:"grill",n:"Épaule d’agneau confite",d:"Confite longuement, pommes sautées",p:null},
+ {c:"grill",n:"Côte de bœuf maître d’hôtel",d:"Pommes sautées",p:null},
+ {c:"grill",n:"Jerk chicken",d:"Le dimanche au barbecue, ambiance reggae",p:null},
+ {c:"bar",n:"Castel, petite bouteille",d:"Bien fraîche",p:1000},
+ {c:"bar",n:"Cocktails",d:"La carte du barman",p:null},
+ {c:"bar",n:"Bières, vins et alcools",d:"Large sélection au bar",p:null}
+];
+var CATS=[["tout","Tout"],["pizzas","Pizzas"],["pates","Pâtes"],["panini","Panini & tacos"],["grill","Grillades"],["bar","Bar"]];
+function fmt(n){return (n===null||n===undefined)?"Prix à confirmer":String(n).replace(/\B(?=(\d{3})+(?!\d))/g," ")+" FCFA";}
+var list=document.getElementById("list"),chips=document.getElementById("chips"),q=document.getElementById("q");
+var active="tout",shown=9;
+function render(){
+  if(!list) return;
+  var term=(q&&q.value?q.value:"").toLowerCase().trim(),html="";
+  var items=MENU.filter(function(it){return (active==="tout"||it.c===active)&&(!term||(it.n+" "+it.d).toLowerCase().indexOf(term)>-1);});
+  var max=term?999:shown;
+  items.slice(0,max).forEach(function(it){
+    var idx=MENU.indexOf(it);
+    html+='<article class="dish"><div><h4>'+it.n+'</h4><p>'+it.d+'</p></div><div class="dish-actions"><div class="pr">'+fmt(it.p)+'</div>'+(it.p?'<button class="add" data-i="'+idx+'" aria-label="Ajouter '+it.n+' au panier">+</button>':'')+'</div></article>';
+  });
+  if(!term&&items.length>shown){html+='<button type="button" class="more" id="more">Voir plus de plats — '+(items.length-shown)+' restants sur '+items.length+'</button>';}
+  list.innerHTML=html||'<p class="empty">Rien ne correspond. Essayez « pizza », « pesto » ou « castel ».</p>';
+  var mb=document.getElementById("more");if(mb) mb.onclick=function(){shown+=8;render();};
+}
+if(chips){CATS.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("role","tab");b.setAttribute("aria-selected",i===0?"true":"false");b.textContent=c[1];b.onclick=function(){active=c[0];shown=9;[].forEach.call(chips.children,function(x){x.setAttribute("aria-selected","false");});b.setAttribute("aria-selected","true");render();};chips.appendChild(b);});}
+if(q) q.addEventListener("input",render);
+render();
+/* ---------- panier WhatsApp ---------- */
+var cart={},bar=document.getElementById("cartbar"),tot=document.getElementById("cart-total"),cnt=document.getElementById("cart-count"),go=document.getElementById("cart-go");
+function upd(){
+  var n=0,s=0,lines=[];
+  Object.keys(cart).forEach(function(k){var l=cart[k];n+=l.q;s+=l.q*l.p;lines.push("- "+l.q+" x "+l.n+" = "+fmt(l.q*l.p));});
+  if(!tot||!cnt||!bar) return;
+  tot.textContent=fmt(s);cnt.textContent=n+(n>1?" plats":" plat");
+  bar.classList.toggle("on",n>0);
+  if(go) go.href="https://wa.me/22655821640?text="+encodeURIComponent("Bonjour Pasta & Basta, je souhaite commander :\n"+lines.join("\n")+"\n\nTotal : "+fmt(s)+"\n\nÀ emporter ou en livraison — adresse et heure à préciser.");
+}
+function onAdd(e){
+  var b=e.target.closest?e.target.closest(".add,.pz .add"):null;if(!b)return;
+  var i=b.getAttribute("data-i")||b.getAttribute("data-n");var it=null;
+  if(b.hasAttribute("data-i")) it=MENU[+b.getAttribute("data-i")];
+  else { var nm=b.getAttribute("data-n"); MENU.forEach(function(m){if(m.n===nm)it=m;}); }
+  if(!it||!it.p)return;
+  cart[it.n]=cart[it.n]||{n:it.n,p:it.p,q:0};cart[it.n].q++;upd();
+  b.textContent="✓";setTimeout(function(){b.textContent="+";},650);
+}
+if(list) list.addEventListener("click",onAdd);
+var pg=document.getElementById("pizza-grid"); if(pg) pg.addEventListener("click",onAdd);
+var clr=document.getElementById("cart-clear"); if(clr) clr.onclick=function(){cart={};upd();};
+/* ---------- révélation ---------- */
+var els=[].slice.call(document.querySelectorAll("[data-reveal]"));
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});},{threshold:0,rootMargin:"0px 0px -4% 0px"});
+  els.forEach(function(el){io.observe(el);});
+  function revealAbove(){var h=window.innerHeight||800;els.forEach(function(el){var r=el.getBoundingClientRect();if(r.top<h*1.05&&r.bottom>-200){el.classList.add("in");}});}
+  window.addEventListener("load",function(){setTimeout(revealAbove,500);});
+  document.addEventListener("visibilitychange",revealAbove);
+}else{els.forEach(function(el){el.classList.add("in");});}
+/* ---------- titres mot à mot ---------- */
+var splits=[].slice.call(document.querySelectorAll("[data-split]"));
+function splitWords(el){
+  var html=el.innerHTML,tmp=document.createElement("div");tmp.innerHTML=html;
+  var out="";
+  function walk(node){
+    if(node.nodeType===3){
+      node.nodeValue.split(/(\s+)/).forEach(function(t){ if(t.trim()){out+='<span class="w"><i>'+t+'</i></span>'; } else if(t){out+=' ';} });
+    } else {
+      var tag=node.tagName.toLowerCase();
+      if(tag==="EM"||tag==="B"||tag==="SPAN"){ out+="<"+tag+">"; node.childNodes.forEach(walk); out+="</"+tag+">"; }
+      else node.childNodes.forEach(walk);
+    }
+  }
+  tmp.childNodes.forEach(walk);
+  el.innerHTML=out;
+}
+splits.forEach(splitWords);
+if("IntersectionObserver" in window){
+  var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io2.unobserve(e.target);}});},{threshold:.2});
+  splits.forEach(function(el){io2.observe(el);});
+  setTimeout(function(){splits.forEach(function(el){el.classList.add("in");});},2600);
+}else{splits.forEach(function(el){el.classList.add("in");});}
+/* ---------- header ---------- */
+var hdr=document.getElementById("hdr");
+window.addEventListener("scroll",function(){if(hdr) hdr.classList.toggle("on",window.scrollY>20);},{passive:true});
+/* ---------- menu mobile ---------- */
+var bg=document.getElementById("burger"),mp=document.getElementById("mpanel");
+if(bg&&mp){bg.onclick=function(){var on=mp.classList.toggle("on");bg.setAttribute("aria-expanded",on?"true":"false");};mp.querySelectorAll("a").forEach(function(a){a.onclick=function(){mp.classList.remove("on");};});}
+/* ---------- galerie plein écran ---------- */
+var gal=document.getElementById("gal");
+if(gal){
+  var lb=document.getElementById("lb"),im=document.getElementById("lb-img"),cap=document.getElementById("lb-cap");
+  gal.addEventListener("click",function(e){var f=e.target.closest("figure");if(!f)return;var s=f.querySelector("img");im.src=s.src;im.alt=s.alt;cap.textContent=f.getAttribute("data-cap")||"";lb.classList.add("on");document.body.style.overflow="hidden";});
+  lb.addEventListener("click",function(e){if(e.target===lb||e.target.id==="lb-x"){lb.classList.remove("on");document.body.style.overflow="";}});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"){lb.classList.remove("on");document.body.style.overflow="";}});
+}
+/* ---------- horaires ---------- */
+var H=document.getElementById("hours");
+if(H){
+  var d=["Lun","Mar","Mer","Jeu","Ven","Sam","Dim"],t=new Date(),today=(t.getDay()+6)%7;
+  var hh="";d.forEach(function(x,i){hh+='<div class="'+(i===today?"open":"")+'"><span>'+x+'</span><b>11h30</b></div>';});
+  H.innerHTML=hh;
+}
+})();
+
+(function(){var r1=/[ \u00a0]+([,.;:!?])/g,r2=/([,;:])(?=[^\s\d])/g;
+function fix(s){return s.replace(r1,"$1").replace(r2,"$1 ").replace(/ {2,}/g," ");}
+function walk(n){if(n.nodeType===3){var v=n.nodeValue;if(v&&v.trim().length>1){var f=fix(v);if(f!==v)n.nodeValue=f;}}else if(n.nodeType===1&&!/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.tagName)&&!n.isContentEditable){for(var i=0;i<n.childNodes.length;i++)walk(n.childNodes[i]);}}
+if(document.body){walk(document.body);var mo=new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(x){walk(x);});});});mo.observe(document.body,{childList:true,subtree:true});}})();</script>
